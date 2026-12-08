@@ -1,16 +1,16 @@
-## Hi there 👋
+# AkiPlayLab
 
-<!--
-**akiplaylab/akiplaylab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+遊び、学び、技術を通じて、新しい可能性を探求する。
 
-Here are some ideas to get you started:
+ゲームや学習アプリ、ものづくりを通じて、楽しさや使いやすさを探求しています。作ること、遊ぶこと、学ぶことを大切にしながら、技術や知見を共有していきます。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 大切にしていること
+
+- シンプルで、長く使い続けられる仕組みを選ぶ。
+- 人間と AI のそれぞれの強みを活かす。
+- 技術や知見を共有し、新しい可能性につなげる。
+
+## 関連リンク
+
+- [AkiPlayLab 公式サイト](https://akiplaylab.github.io/)
+- [共通開発原則](https://akiplaylab.github.io/principles/)
